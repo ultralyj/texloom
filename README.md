@@ -3,7 +3,13 @@
   <h1>TeXloom</h1>
   <p><strong>专为与 AI Agent 协作打造的本地优先（Local-First）LaTeX 实时编辑器</strong></p>
   <p>
-    支持 <strong>macOS / Ubuntu (Linux) / Windows</strong> · 实时分栏 PDF 预览 · 双向 SyncTeX · 内置「修订模式」与结构化 Agent 交办清单
+    <a href="https://github.com/ultralyj/texloom/actions/workflows/ci.yml"><img src="https://github.com/ultralyj/texloom/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+    <img src="https://img.shields.io/badge/Node.js-%3E%3D22.13-339933?logo=node.js&logoColor=white" alt="Node.js >= 22.13" />
+    <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Ubuntu%20%7C%20Windows-5740d5" alt="Platform: macOS | Ubuntu | Windows" />
+  </p>
+  <p>
+    <b>简体中文</b> | <a href="README_EN.md">English</a>
   </p>
   <p>
     <a href="#为什么选择-texloom-与-agent-协作">Agent 协作流</a> ·
