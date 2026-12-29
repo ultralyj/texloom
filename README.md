@@ -8,7 +8,7 @@
   <p>
     <a href="#为什么选择-texloom-与-agent-协作">Agent 协作流</a> ·
     <a href="#核心特性">核心特性</a> ·
-    <a href="#多平台安装与配置教程">多平台教程（含 LaTeX 安装）</a> ·
+    <a href="#多平台安装与配置教程">多平台教程</a> ·
     <a href="#快捷键">快捷键</a> ·
     <a href="#常见问题排查">常见问题</a>
   </p>
@@ -53,7 +53,7 @@ flowchart LR
 <details>
 <summary>查看一键复制给 Agent 的 Markdown 示例</summary>
 
-```markdown
+````markdown
 # LaTeX 修订说明与修改要求
 
 - 项目目录：`/path/to/your-thesis`
@@ -87,7 +87,7 @@ flowchart LR
 - **定位原文**：
   > 现有方法大多依赖精确动力学模型，在复杂地形下稳定性有限。
 - **具体要求**：补充 2 篇 2024–2025 年人形机器人强化学习相关文献引用。
-```
+````
 
 </details>
 
